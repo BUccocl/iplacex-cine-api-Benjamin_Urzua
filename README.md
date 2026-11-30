@@ -1,1 +1,1 @@
-# iplacex-cine-api-Benjamin_Urzua
+# API REST Express para administración de películas favoritas de empleados de IPLACEX
